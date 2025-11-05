@@ -1,0 +1,17 @@
+:root {
+    --naranja-intenso: #E26316;
+    --naranja-suave: #EC8E00;
+    --verde-intenso: #005620;
+    --verde-suave: #4CAF50;
+    --morado-intenso: #672db3;
+    --morado-suave: #9660d8;
+    --negro:#010101;
+    --blanco:#f1f1f1;
+
+    body{
+    margin:0;
+    padding: 0;
+    background-color: #4caf4f6d;
+
+    }
+}

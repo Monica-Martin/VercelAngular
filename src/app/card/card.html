@@ -1,0 +1,12 @@
+
+    <div class="card">
+        <img [src]="producto.imagen" [alt]="producto.nombre" class="card-img" />
+        <h3 class="card-title">{{ producto.nombre }}</h3>
+        <p class="card-description">{{ producto.descripcion }}</p>
+        <p class="card-price">{{ producto.precio }} €</p>
+        <p *ngIf="producto.stock === 0" class="sin-stock">Producto no disponible</p>
+        <button *ngIf="producto.stock > 0" (click)="comprar()">Comprar</button>
+    </div>
+
+
+

@@ -1,0 +1,23 @@
+main{
+    height: 400px;
+    margin-top: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.divImg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.divImg img{
+    width: 500px;
+    height: auto;
+}
+
